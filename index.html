@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Site</title>
+    <link rel="stylesheet" href="/assets/css/style.css" />
+  </head>
+  <body>
+    <!-- header -->
+    <header class="header">
+      <!-- logo -->
+      <div class="logo">
+        <img src="/assets/image/logo.jpg" alt="" />
+      </div>
+
+      <!-- desktop menu -->
+      <nav class="menu">
+        <ul>
+          <li><a href="#">خانه</a></li>
+          <li><a href="#">محصولات</a></li>
+          <li><a href="#">درباره ما</a></li>
+          <li><a href="#">تماس با ما</a></li>
+        </ul>
+      </nav>
+
+      <!-- mobile menu -->
+      <details class="mobileMenu display">
+        <summary>
+          <img width="25px" src="/assets/image/svg/menu.svg" alt="" />
+        </summary>
+        <ul dir="rtl">
+          <li><a href="#">خانه</a></li>
+          <li><a href="#">محصولات</a></li>
+          <li><a href="#">درباره ما</a></li>
+          <li><a href="#">تماس با ما</a></li>
+        </ul>
+      </details>
+    </header>
+
+    <!-- main -->
+    <main class="content">
+      <!-- title -->
+      <h1>محصولات ما</h1>
+
+      <!-- table -->
+      <table dir="rtl">
+        <thead>
+          <tr>
+            <th>نام محصول</th>
+            <th>قیمت</th>
+            <th>تصویر</th>
+            <th>تعداد</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>بنلی 300</td>
+            <td>350.000.000 تومان</td>
+            <td>
+              <a href="#product1">
+                <img src="/assets/image/benelli-300.png" alt="" />
+              </a>
+            </td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>آپاچی 180</td>
+            <td>200.000.000 تومان</td>
+            <td>
+              <a href="#product2">
+                <img src="/assets/image/Apache-180.png" alt="" />
+              </a>
+            </td>
+            <td>7</td>
+          </tr>
+          <tr>
+            <td>پالس 180</td>
+            <td>140.000.000 تومان</td>
+            <td>
+              <a href="#product3">
+                <img src="/assets/image/pulsar-180.png" alt="" />
+              </a>
+            </td>
+            <td>6</td>
+          </tr>
+          <tr>
+            <td>یاماها آیروکس 155</td>
+            <td>450.000.000 تومان</td>
+            <td>
+              <a href="#product4">
+                <img src="/assets/image/Yamaha-Aerox-155.png" alt="" />
+              </a>
+            </td>
+            <td>13</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">جمع کل</td>
+            <td>30</td>
+          </tr>
+        </tfoot>
+      </table>
+
+      <!-- modal -->
+      <div id="product1" class="modal targetModal">
+        <img src="/assets/image/benelli-300.png" alt="" />
+        <a href="#" class="closeBtn">❌</a>
+      </div>
+
+      <div id="product2" class="modal targetModal">
+        <img src="/assets/image/Apache-180.png" alt="" />
+        <a href="#" class="closeBtn">❌</a>
+      </div>
+
+      <div id="product3" class="modal targetModal">
+        <img src="/assets/image/pulsar-180.png" alt="" />
+        <a href="#" class="closeBtn">❌</a>
+      </div>
+
+      <div id="product4" class="modal targetModal">
+        <img src="/assets/image/Yamaha-Aerox-155.png" alt="" />
+        <a href="#" class="closeBtn">❌</a>
+      </div>
+    </main>
+    <!-- footer -->
+    <footer class="footer">
+      <p>&copy; تمامی حقوق محفوظ است. 2024</p>
+    </footer>
+  </body>
+</html>

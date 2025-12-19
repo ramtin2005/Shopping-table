@@ -1,0 +1,244 @@
+@font-face {
+    font-family: vazir;
+    src: url(/assets/font/persianFont/vazir-font-v18.0.0/Vazir.woff);
+    src: url(/assets/font/persianFont/vazir-font-v18.0.0/Vazir.woff2);
+}
+/* reset style */
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: vazir;
+    scroll-behavior: smooth;
+    transition: all 0.5s;
+    text-decoration: none;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+/* header style */
+.header{
+    background: linear-gradient(45deg,black,green,black);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* logo style */
+.logo{
+    width: 60px;
+    height: 60px;
+}
+
+.logo img{
+    height: 100%;
+    border-radius: 100%;
+    outline: 2px dashed red;
+    outline-offset: 4px;
+}
+
+.logo img:hover{
+    transform: scale(1.2);
+    outline: 2px solid red;
+}
+/* desktop menu */
+.menu ul{
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    border-bottom:5px dotted rgb(255, 229, 0);
+    border-right:5px dotted rgb(255, 229, 0);
+}
+
+.menu a{
+    color: red;
+    font-size: 16px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.menu ul:hover{
+    border-top:5px dashed rgb(255, 229, 0);
+    border-left:5px dashed rgb(255, 229, 0);
+    border-right: none;
+    border-bottom: none;
+}
+
+.menu a:hover{
+    transform: rotate(360deg);
+    color: white;
+}
+/* footer style */
+.footer{
+    background: linear-gradient(45deg,green,black,green);
+    padding: 10px;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+/* main style */
+.content{
+    background: url(/assets/image/background-motor.jpg) center / cover no-repeat, rgba(255, 255, 255, 0.253);
+    background-blend-mode: overlay;
+    flex: 1;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+/* title style */
+.content h1{
+    color: white;
+    text-shadow: 0 0 5px red;
+}
+
+.content h1:hover{
+    color: black;
+    text-shadow: 0 0 5px blue;
+}
+/* table style */
+table{
+    width: 100%;
+    border-spacing: 5px;
+    /* border-collapse: collapse; */
+}
+
+td, th{
+    text-align: center;
+    border: 1px solid white;
+    border-radius: 15px;
+    padding: 10px 5px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+tbody tr{
+    background-color: rgb(0 120 255 / 50%);
+}
+
+th{
+    background-color: #252525c2;
+    color: white;
+}
+
+tfoot td{
+    background-color: #ffd700b8;
+}
+
+table img{
+    height: 65px;
+}
+
+tbody tr:hover{
+    background-color: #797979a8;
+}
+
+tbody tr:active{
+    background-color: rgba(27, 27, 27, 0.363);
+    color: white;
+}
+
+table img:hover{
+    transform: scale(3);
+    filter: drop-shadow(0 0 3px red);
+}
+/* modal style */
+.modal{
+    width: 100%;
+    height: 92%;
+    position: absolute;
+    top: 100px;
+    background-color: rgb(32 32 32 / 80%);
+    backdrop-filter: blur(2px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal img{
+    width: 50%;
+}
+
+.targetModal{
+    opacity: 0;
+    visibility: hidden;
+}
+
+.targetModal:target{
+    opacity: 1;
+    visibility: visible;
+}
+
+.closeBtn{
+    width: 30px;
+    height: 30px;
+    background-color: black;
+    border: 1px solid yellow;
+    border-radius: 100%;
+    font-size: 20px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* mobile menu */
+.display{
+    display: none;
+}
+
+thead{
+    position: sticky;
+    top: 0;
+}
+
+summary{
+    list-style: none;
+}
+
+.mobileMenu ul{
+    list-style: none;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px red;
+    z-index: 1;
+    position: absolute;
+    right: 15px;
+}
+
+.mobileMenu a{
+    color: black;
+    display: inline-block;
+}
+
+.mobileMenu a:hover{
+    transform: scale(1.1);
+    color: blue;
+}
+/* respansive */
+@media (max-width:600px) {
+    .menu{
+        display: none;
+    }
+    .display{
+        display: inline-block;
+    }
+    table, thead, tbody, tfoot, tr, td, th{
+        display: block;
+    }
+    tr{
+        margin-top: 10px;
+    }
+    .modal img{
+        width: 80%;
+    }
+}
